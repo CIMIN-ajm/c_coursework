@@ -1,0 +1,24 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.out
+*.ilk
+*.pdb
+*.gch
+a.out
+
+# Visual Studio / Dev-C++ 生成目录
+Debug/
+Release/
+*.layout
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
